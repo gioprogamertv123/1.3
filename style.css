@@ -1,0 +1,153 @@
+* {
+    padding: 0;
+    margin: 0;
+  }
+  
+  .topbar {
+    background-color: #333;
+    overflow: hidden;
+    height: 67px;
+    width: 100%;
+    top: 1;
+  }
+  
+  .topbar p {
+    text-decoration: none;
+    cursor: pointer;
+    font-family: 'Poppins';
+    color: white;
+    font-size: larger;
+    margin-left: 20px;
+    transition: 0.5s;
+  }
+  
+  .topbar a:hover {
+    color:#868686;
+    transition: 0.5s;
+  }
+  
+  .active {
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Poppins';
+    color: white;
+    margin-left: 150px;
+    margin-top: 10px;
+    position: absolute;
+  }
+  
+  .cursorhomeandlogo {
+    cursor: pointer;
+  }
+  
+  .active1 {
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Poppins';
+    color: white;
+    margin-left: 330px;
+    margin-top: 10px;
+    position: absolute;
+  }
+  
+  .active2 {
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Poppins';
+    color: white;
+    margin-left: 535px;
+    margin-top: 10px;
+    position: absolute;
+  }
+  
+  .active3 {
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Poppins';
+    color: white;
+    margin-left: 870px;
+    margin-top: 10px;
+    position: absolute;
+  }
+  
+  .logo {
+    position: absolute;
+    width: 60px;
+    margin-top: 5px;
+  }
+  
+  .imagebg {
+    width: 1200px;
+    height: 105vh;
+    background-color: rgb(224, 222, 222);
+    margin-left: 25%;
+    margin-top: 50px;
+    border-radius: 50px;
+  }
+
+
+  .whatapp {
+    font-family: 'Poppins';
+    font-size: 40px;
+    text-align: center;
+    align-items: center;
+    position: absolute;
+    margin-left: 60px;
+    margin-top: 20px;
+  }
+
+  .vs {
+    font-family: 'Poppins';
+    font-size: 32px;
+    margin-left: 30px;
+    margin-top: 11vh;
+    position: absolute;
+  }
+
+  .imgvs {
+    width: 480px;
+    margin-left: 75vh;
+    margin-top: 35vh;
+  
+  }
+
+  .logovs {
+    width: 50px;
+    margin-left: -83.5vh;
+    position: absolute;
+    margin-top: 100px;
+  }
+
+  .description {
+    font-family: 'Poppins';
+    font-weight: 600;
+    margin-top: -45vh;
+    margin-left: 30px;
+  }
+
+  .endingbar {
+    background-color: #929191;
+    position: absolute;
+    border-radius: 50px;
+    width: 1150px;
+    height: 200px;
+    margin-left: 2.5vh;
+    border-color: black;
+    border-width: thick;
+    margin-top: 6vh;
+  }
+  
+  .endingbar h1 {
+    font-family: 'Poppins'; 
+    text-align: center;
+  }
+  
+  .ending1 {
+    margin-top: 75px;
+    font-size: 40px;
+  }
+  
+  .ending2 {
+    font-size: 15px;
+    margin-top: 30px;
+  }
